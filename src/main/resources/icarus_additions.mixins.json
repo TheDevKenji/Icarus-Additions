@@ -11,7 +11,8 @@
     "ServerGamePacketListenerImplAccessor"
   ],
   "client": [
-    "WingsLayerMixin",
+    "compat.icarusrewinged.RewingedFixedWingModelMixin",
+    "WingEntityModelMixin",
     "CameraMixin",
     "AbstractClientPlayerPatchMixin",
     "ToggleKeyMappingInvoker"

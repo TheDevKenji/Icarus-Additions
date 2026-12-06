@@ -27,6 +27,7 @@ public class IcarusAdditions {
 
     public static boolean EFM_LOADED = IcarusAdditions.isLoaded("epicfight");
     public static boolean EMF_LOADED = IcarusAdditions.isLoaded("entity_model_features");
+    public static boolean ICARUS_REWINGED_LOADED = IcarusAdditions.isLoaded("icarusrewinged");
 
 
     public IcarusAdditions() {

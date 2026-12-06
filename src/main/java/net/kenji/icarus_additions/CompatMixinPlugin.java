@@ -35,6 +35,10 @@ public class CompatMixinPlugin implements IMixinConfigPlugin {
             if (mixinClassName.endsWith("PlayerPatchMixin"))
                 return false;
         }
+        if(!IcarusAdditions.ICARUS_REWINGED_LOADED){
+            if (mixinClassName.endsWith("RewingedFixedWingModelMixin"))
+                return false;
+        }
         return true;
     }
 
